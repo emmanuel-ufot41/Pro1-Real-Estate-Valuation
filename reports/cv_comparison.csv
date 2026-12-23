@@ -1,0 +1,10 @@
+model,RMSE,MAE,R2
+RandomForest,7.701,5.064,0.655
+ExtraTrees,7.817,5.116,0.65
+SVR,7.824,5.247,0.65
+Lasso,8.064,5.465,0.626
+ElasticNet,8.077,5.512,0.627
+Ridge,8.09,5.511,0.624
+Linear,8.095,5.51,0.623
+GradientBoosting,8.254,5.37,0.592
+KNN,8.695,6.099,0.568
